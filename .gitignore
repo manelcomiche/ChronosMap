@@ -1,0 +1,21 @@
+# Output directories
+Organizado/
+
+# Cache and temporary files
+.cache_organizer/
+__pycache__/
+*.py[cod]
+*$py.class
+
+# User requested ignore
+/trash/
+
+# Environments
+.venv/
+venv/
+ENV/
+env/
+
+# OS generated files
+.DS_Store
+Thumbs.db
